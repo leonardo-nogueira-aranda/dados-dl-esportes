@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nome": "Chuteira Society Nike Mercurial Superfly 10 Academy - Azul",
+    "descricao": "Leve e confortável para jogadores que gostam de velocidade.",
+    "preco": "R$ 399,90",
+    "imagem": "chuteira1.png"
+  },
+  {
+    "id": 2,
+    "nome": "Chuteira Society Nike Phantom 6 Club Low - preto",
+    "descricao": "Modelo preto com visual moderno para seus melhores jogos.",
+    "preco": "R$ 429,90",
+    "imagem": "chuteira2.png"
+  },
+  {
+    "id": 3,
+    "nome": "Chuteira Nike Society Phantom GX II Club TF Azul",
+    "descricao": "Design esportivo e conforto para treinos e partidas.",
+    "preco": "R$ 449,90",
+    "imagem": "chuteira3.png"
+  },
+  {
+    "id": 4,
+    "nome": "Chuteira Nike Phantom 6 High Elite TF",
+    "descricao": "Modelo versátil para quem procura conforto e praticidade.",
+    "preco": "R$ 379,90",
+    "imagem": "chuteira4.png"
+  }
+]
